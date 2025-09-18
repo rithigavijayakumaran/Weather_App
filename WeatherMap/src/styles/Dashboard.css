@@ -1,0 +1,21 @@
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(170, 169, 169);
+    height: 50vh;
+    width: auto;
+    padding: 3rem;
+    
+}
+
+.input{
+    display:flex;
+    gap:2rem;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  background-color: aliceblue;         
+}
